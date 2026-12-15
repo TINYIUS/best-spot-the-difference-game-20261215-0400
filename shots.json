@@ -1,0 +1,6 @@
+[
+  { "name": "1-market.jpg", "query": "?shot=play&level=2&found=3&seed=1" },
+  { "name": "2-harbor.jpg", "query": "?shot=play&level=1&found=3&seed=1" },
+  { "name": "3-garden.jpg", "query": "?shot=play&level=3&found=4&hint=1&seed=1" },
+  { "name": "4-night.jpg", "query": "?shot=play&level=4&found=4&seed=1" }
+]
