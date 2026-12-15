@@ -40,11 +40,15 @@ export class Sfx {
   click() { this.tone(660, { dur: 0.07, type: 'triangle', gain: 0.12 }); }
 
   /** A bright two-note chime; pitch climbs as more differences are found. */
-  found(step = 0) {
+  found(step = 0, swift = false) {
     const base = 523.25 * Math.pow(2, Math.min(step, 10) / 12);
     this.tone(base, { dur: 0.16, type: 'triangle', gain: 0.22 });
     this.tone(base * 1.5, { dur: 0.24, type: 'triangle', gain: 0.2, delay: 0.07 });
     this.tone(base * 2, { dur: 0.3, gain: 0.1, delay: 0.14 });
+    if (swift) { // sparkle arpeggio on top for a swift find
+      [2.5, 3, 4].forEach((m, i) =>
+        this.tone(base * m, { dur: 0.22, gain: 0.09, delay: 0.16 + i * 0.055 }));
+    }
   }
 
   wrong() {

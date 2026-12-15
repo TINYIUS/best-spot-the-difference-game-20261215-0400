@@ -26,18 +26,20 @@ export const SCORE = {
 };
 
 export const PALETTE = {
-  backdrop: '#17233b',
-  backdrop2: '#22345c',
+  backdrop: '#101a33',
+  backdrop2: '#24365f',
   panel: '#fdf6e9',
   ink: '#22304d',
-  muted: '#93a5c4',
+  muted: '#a7b8d8',
   accent: '#ffb703',
   accent2: '#fb7185',
   good: '#22c55e',
   goodDark: '#15803d',
   bad: '#ef4444',
   chip: '#2b3d66',
-  chipEdge: '#41598c',
+  chipEdge: '#55709f',
+  gold: '#e8b13c',
+  teal: '#2dd4bf',
 };
 
 export const FONT = '"Avenir Next", "Trebuchet MS", system-ui, -apple-system, "Segoe UI", sans-serif';

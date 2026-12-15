@@ -10,9 +10,12 @@ runs out.
 **Double Take** is an original spot-the-difference game that runs offline
 in a desktop browser from static files. Four hand-drawn procedural
 pictures — a market, a harbor, a garden and a starlight camp — sit side
-by side in framed panels, each hiding 8–10 differences: a missing crate,
-a shifted sail, a lantern that changed colour. Found differences get a
-ring on both pictures, and a big counter always shows how many remain.
+by side in gallery frames, each hiding 8–10 differences: a missing crate,
+a shifted sail, a lantern that changed colour. Every picture is layered
+illustration: sun and moon glow, roof tiles and wood grain, cobbles and
+mown stripes, aurora and fireflies, paper grain and a soft vignette.
+Found differences get a glowing ring on both pictures, and a big counter
+with a progress arc always shows how many remain.
 
 ## How it plays
 
@@ -21,12 +24,14 @@ ring on both pictures, and a big counter always shows how many remain.
 - **Keyboard too** — move the magnifier with the arrow keys and press
   Enter to mark a spot; H asks for a hint, P pauses.
 - **Score against the clock** — 100 points a find, a swift bonus for
-  quick successive finds, −25 and +5 seconds for a wrong click, −50 a
-  hint (three per picture), and bonuses for finishing a picture,
-  flawlessly or not.
-- **Levels unlock** as you clear them, best score is kept between
-  visits, and every sound is generated in code — no audio files, no
-  network requests, no libraries.
+  quick successive finds, a streak badge for three finds in a row, −25
+  and +5 seconds for a wrong click, −50 a hint (three per picture), and
+  bonuses for finishing a picture, flawlessly or not.
+- **Levels unlock** as you clear them; the title screen shows all four
+  pictures as framed previews (click an unlocked one to start there),
+  the picker shows live miniatures, best score is kept between visits,
+  and every sound is generated in code — no audio files, no network
+  requests, no libraries.
 
 ## Layout
 
